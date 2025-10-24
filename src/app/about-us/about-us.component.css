@@ -1,0 +1,74 @@
+
+.about-container {
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-items: center;
+  background-color: #121212; /* темный фон */
+  color: #ffffff; /* белый текст */
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #6200ea;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #3700b3;
+}
+
+.carousel {
+  width: 600px;           
+  height: 300px;          
+  overflow: hidden;       
+  margin: 20px auto;     
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.carousel img {
+  width: 100%;            
+  height: 100%;           
+  object-fit: cover;     
+  display: none;          
+}
+
+.carousel img.active {
+  display: block;         
+}
+
+.carousel-buttons {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.carousel-buttons button {
+  margin: 0 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.contact-info {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: black;
+  border-radius: 8px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+.contact-info p {
+  margin: 4px 0;
+}

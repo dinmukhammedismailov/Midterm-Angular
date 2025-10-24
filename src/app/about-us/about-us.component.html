@@ -1,0 +1,33 @@
+<div class="about-container">
+  <h1>{{ title }}</h1>
+<p>{{ description }}</p>
+
+<div class="carousel">
+  <img [src]="images[0]" [class.active]="currentIndex === 0">
+  <img [src]="images[1]" [class.active]="currentIndex === 1">
+  <img [src]="images[2]" [class.active]="currentIndex === 2">
+</div>
+
+<div class="carousel-buttons">
+  <button (click)="prev()">‹</button>
+  <button (click)="next()">›</button>
+</div>
+
+  <p>My name is Dimash</p>
+  <p>I love watching anime, playing videogames, and coding</p>
+
+  <button (click)="showMessage()">Click me!</button>
+
+  <button (click)="addLike()">Like ❤️</button>
+  <span>Likes: {{ likes }}</span>
+
+
+
+  <div class="contact-info">
+  <h2>Contact Us</h2>
+  <p>Name: {{ contactName }}</p>
+  <p>Email: {{ contactEmail }}</p>
+  <p>Phone: {{ contactPhone }}</p>
+</div>
+  
+</div>
